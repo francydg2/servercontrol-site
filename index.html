@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Server Control — Il bot di protezione per il tuo server Discord</title>
+  <meta name="description" content="Server Control: protezioni anti-raid, anti-nuke e anti-spam, backup con codici, sistema di verifica e moderazione completa per server Discord.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="logo">🛡️</div>
+    <h1>Server <span class="accent">Control</span></h1>
+    <p class="tagline">
+      Protezioni automaticamente anti-raid, anti-nuke e anti-spam,
+      backup con codici, verifica dei membri e moderazione completa.
+      Tutto leggero, senza lag, anche sui server più grandi.
+    </p>
+    <a class="btn" href="https://discord.com/oauth2/authorize?client_id=1544587499891073054&permissions=268529212&scope=bot%20applications.commands">➕ Aggiungi al tuo server</a>
+    <a class="btn secondary" href="#comandi">📜 Comandi</a>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <h2>🛡️ Protezioni automatiche</h2>
+    <p class="sub">Configurabili per ogni server, con pannello dedicato e whitelists per lo staff.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">🚨</div>
+        <h3>Anti-raid</h3>
+        <p>Rileva ingressi massivi e attiva il lockdown automatico del server. Sblocco con un solo click per lo staff.</p>
+      </div>
+      <div class="card">
+        <div class="icon">💣</div>
+        <h3>Anti-nuke</h3>
+        <p>Eliminazioni di massa di canali, ruoli o ban? Rollback automatico e lockdown immediato.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🤖</div>
+        <h3>Anti-bot</h3>
+        <p>Gli account sospetti vengono segnalati allo staff con pulsanti di conferma: nessuna azione senza approvazione umana.</p>
+      </div>
+      <div class="card">
+        <div class="icon">💬</div>
+        <h3>Anti-spam</h3>
+        <p>Rate limit, protection dai mention spam, filtri link/invite ed embed. Punizioni configurabili e proporzionate.</p>
+      </div>
+      <div class="card">
+        <div class="icon">📦</div>
+        <h3>Backup con codici</h3>
+        <p>Backup della struttura del server ripristinabili con un codice breve. Protezioni anti-abuso integrate.</p>
+      </div>
+      <div class="card">
+        <div class="icon">✅</div>
+        <h3>Verifica membri</h3>
+        <p>Sistema di verifica a domande personalizzato con ticket privati e assegnazione automatica del ruolo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="comandi" style="background: var(--bg2);">
+  <div class="container">
+    <h2>📜 Comandi principali</h2>
+    <p class="sub">Slash command moderni, visibili solo a chi può usarli.</p>
+    <table>
+      <tr><th>Comando</th><th>Descrizione</th><th>Chi</th></tr>
+      <tr><td><code>/protezioni</code></td><td>Pannello di controllo di tutte le protezioni</td><td>Staff</td></tr>
+      <tr><td><code>/backup crea</code></td><td>Backup del server con codice di ripristino</td><td>Admin</td></tr>
+      <tr><td><code>/restore</code></td><td>Ripristino del server da codice backup</td><td>Admin</td></tr>
+      <tr><td><code>/lockdown</code> / <code>/unlockdown</code></td><td>Blocca e sblocca l'intero server</td><td>Admin</td></tr>
+      <tr><td><code>/warn</code> · <code>/warnlist</code> · <code>/unwarn</code></td><td>Warn persistenti con escalation automatica</td><td>Mod</td></tr>
+      <tr><td><code>/ban</code> · <code>/kick</code> · <code>/timeout</code></td><td>Moderazione classica</td><td>Mod</td></tr>
+      <tr><td><code>/suggest</code></td><td>Suggerimenti della community con voti 👍/👎</td><td>Tutti</td></tr>
+      <tr><td><code>/announce</code></td><td>Annunci ufficiali in embed</td><td>Staff</td></tr>
+      <tr><td><code>/help</code> · <code>/ping</code></td><td>Info e stato del bot</td><td>Tutti</td></tr>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="container" style="text-align:center;">
+    <h2>🚀 Pronto a proteggere il tuo server?</h2>
+    <p class="sub">Aggiungi Server Control in meno di 30 secondi e configura le protezioni con <code>/protezioni</code>.</p>
+    <a class="btn" href="https://discord.com/oauth2/authorize?client_id=1544587499891073054&permissions=268529212&scope=bot%20applications.commands">➕ Aggiungi al tuo server</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>
+      <a href="privacy.html">Privacy Policy</a> ·
+      <a href="terms.html">Termini di Servizio</a>
+    </p>
+    <p style="margin-top:8px;">Server Control non è affiliato con Discord Inc.</p>
+  </div>
+</footer>
+
+</body>
+</html>
